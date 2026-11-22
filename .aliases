@@ -174,4 +174,12 @@ if command -v firejail >/dev/null 2>&1; then
 	}
 fi
 
+# Start zeditor in background when firejail is available
+if command -v firejail >/dev/null 2>&1; then
+	zeditor() {
+		firejail -- zeditor "$@" >/dev/null 2>&1 &
+		disown
+	}
+fi
+
 command -v pnpm >/dev/null 2>&1 && alias npm=pnpm
