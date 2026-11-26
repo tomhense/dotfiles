@@ -2,4 +2,4 @@
 Description=IRB VPN Reminder
 
 [Service]
-ExecStart=%h/scripts/vpn-reminder IRB
+ExecStart=%h/scripts/vpn-reminder IRB eduVPN
