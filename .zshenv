@@ -97,3 +97,5 @@ export PARALLEL_HOME="${XDG_CONFIG_HOME:-$HOME/.config}/parallel"
 export CODEX_HOME="$XDG_CONFIG_HOME"/codex
 export KDEHOME="${XDG_CONFIG_HOME:-$HOME/.config}/kde"
 
+# Steam
+export PROTON_ENABLE_WAYLAND=1

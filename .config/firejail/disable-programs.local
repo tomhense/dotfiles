@@ -5,4 +5,8 @@ blacklist ${HOME}/.local/share/zed
 blacklist ${HOME}/.local/state/tasks.org
 
 blacklist ${HOME}/.config/codex
+blacklist ${HOME}/.config/Codex
+
+blacklist ${DOCUMENTS}/KeePassXC
+
 blacklist ${HOME}/.config/zed
