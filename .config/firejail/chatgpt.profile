@@ -29,6 +29,7 @@ mkdir ${HOME}/.config/codex
 whitelist ${DOCUMENTS}
 whitelist ${DOWNLOADS}
 whitelist ${HOME}/.ansible
+whitelist ${HOME}/.config/ChatGPT
 whitelist ${HOME}/.config/Codex
 whitelist ${HOME}/.config/codex
 whitelist ${HOME}/.config/nvim

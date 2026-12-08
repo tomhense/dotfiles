@@ -53,6 +53,11 @@ for km in viopp visual; do
 	done
 done
 
+# Fix weird shift+enter behavior (previously send ^[0M )
+insert-newline() { LBUFFER+=$'\n' }
+zle -N insert-newline
+bindkey -M viins '\eOM' insert-newline
+
 # Disable colors if we are in cool-retro-term
 if [ -e "$COLORSCHEMES_DIR" ]; then
 	export TERM='xterm-mono'

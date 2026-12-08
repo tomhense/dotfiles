@@ -1,1 +1,4 @@
 noblacklist /media
+ignore private-bin
+ignore private-dev
+ignore private-tmp
