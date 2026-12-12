@@ -1,0 +1,11 @@
+# My try on getting system trash working. The trash binary is available but still doesn't work. Now using obsidians own .trash mechanic
+#noblacklist ${HOME}/.local/bin
+#noblacklist ${HOME}/.local/share/uv/tools/trash-cli
+#whitelist ${HOME}/.local/bin
+#whitelist ${HOME}/.local/share/uv/tools/trash-cli
+#
+#ignore apparmor
+#include allow-python3.inc
+#ignore include disable-exec.inc
+#
+#private-bin trash-put,trash,stat,python*

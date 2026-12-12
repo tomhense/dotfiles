@@ -1,0 +1,13 @@
+# Un-blacklist relocated CARGO_HOME and RUSTUP_HOME
+noblacklist ${HOME}/.local/share/cargo
+noblacklist ${HOME}/.local/share/rustup
+ignore blacklist ${HOME}/.local/share/cargo
+ignore blacklist ${HOME}/.local/share/rustup
+ignore blacklist ${HOME}/.local/share/cargo/bin/rustup
+
+# Match cargo.profile's read-only handling for bin
+ignore read-only ${HOME}/.local/share/cargo/bin
+
+# If your profile uses whitelist, also include:
+whitelist ${HOME}/.local/share/cargo
+whitelist ${HOME}/.local/share/rustup

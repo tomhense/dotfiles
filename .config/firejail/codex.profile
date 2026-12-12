@@ -42,6 +42,11 @@ noblacklist ${HOME}/Android
 noblacklist ${HOME}/.local/share/gradle
 noblacklist ${HOME}/.local/share/uv
 noblacklist ${HOME}/.local/share/cargo
+noblacklist ${HOME}/.local/share/cargo/bin/rustup
+noblacklist ${HOME}/.local/share/cargo/bin/rustc
+noblacklist ${HOME}/.local/share/cargo/bin/rust-gdb
+noblacklist ${HOME}/.local/share/cargo/bin/rust-lldb
+noblacklist ${HOME}/.rustup
 noblacklist ${HOME}/.gitconfig
 
 blacklist ${RUNUSER}
@@ -51,12 +56,17 @@ include disable-programs.inc
 include disable-xdg.inc
 include disable-proc.inc
 
+#ignore read-only ${HOME}/.local/share/cargo/bin
+#ignore read-only ${HOME}/.local/share/cargo/bin/rustup
+#ignore apparmor
+
 whitelist ${HOME}/.config/nvim
 whitelist ${HOME}/.config/codex
 whitelist ${HOME}/Android
 whitelist ${HOME}/.local/share/gradle
 whitelist ${HOME}/.local/share/uv
 whitelist ${HOME}/.local/share/cargo
+whitelist ${HOME}/.rustup
 whitelist ${HOME}/.ansible
 whitelist ${HOME}/.gitconfig
 
