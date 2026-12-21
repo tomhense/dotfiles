@@ -167,7 +167,7 @@ if command -v firejail >/dev/null 2>&1; then
 
 	# Start codium in background when firejail is available
 	codium() {
-		firejail codium "$@" >/dev/null 2>&1 &
+		firejail codium --profile Default "$@" >/dev/null 2>&1 &
 		disown
 	}
 	codium-irb() {
