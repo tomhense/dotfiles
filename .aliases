@@ -161,25 +161,23 @@ alias c=clear
 # Tmux
 alias tm='tmux attach || tmux new'
 
-# Codex
 if command -v firejail >/dev/null 2>&1; then
-	alias codex='firejail --whitelist="${PWD}" codex --dangerously-bypass-approvals-and-sandbox --no-daemon --dangerously-bypass-hook-trust'
-fi
+	# Codex
+	alias codex='firejail codex --dangerously-bypass-approvals-and-sandbox --no-daemon --dangerously-bypass-hook-trust'
 
-# Start codium in background when firejail is available
-if command -v firejail >/dev/null 2>&1; then
+	# Start codium in background when firejail is available
 	codium() {
-		firejail -- codium "$@" >/dev/null 2>&1 &
+		firejail codium "$@" >/dev/null 2>&1 &
 		disown
 	}
-fi
+	codium-irb() {
+		firejail codium --profile IRB "$@" >/dev/null 2>&1 &
+		disown
+	}
 
-# Start zeditor in background when firejail is available
-if command -v firejail >/dev/null 2>&1; then
+	# Start zeditor in background when firejail is available
 	zeditor() {
 		firejail -- zeditor "$@" >/dev/null 2>&1 &
 		disown
 	}
 fi
-
-command -v pnpm >/dev/null 2>&1 && alias npm=pnpm

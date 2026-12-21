@@ -1,12 +1,16 @@
 blacklist ${HOME}/.cache/zed
+blacklist ${HOME}/.cache/umu
+blacklist ${HOME}/.cache/umu-protonfixes
 
 blacklist ${HOME}/.local/share/tasks.org
 blacklist ${HOME}/.local/share/zed
+
 blacklist ${HOME}/.local/state/tasks.org
 
 blacklist ${HOME}/.config/codex
 blacklist ${HOME}/.config/Codex
+blacklist ${HOME}/.config/ChatGPT
+blacklist ${HOME}/.config/zed
 
 blacklist ${DOCUMENTS}/KeePassXC
 
-blacklist ${HOME}/.config/zed

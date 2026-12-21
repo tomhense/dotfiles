@@ -1,3 +1,37 @@
+#net enp12s0
+#netfilter nolocal.net
+#netfilter6 nolocal6.net
+
+noblacklist ${HOME}/Documents
+noblacklist ${HOME}/.config/nvim
+noblacklist ${HOME}/.config/codex # Because we use CODEX_HOME
+noblacklist ${HOME}/Android
+noblacklist ${HOME}/.local/share/gradle
+noblacklist ${HOME}/.local/share/uv
+noblacklist ${HOME}/.local/share/cargo
+noblacklist ${HOME}/.local/share/cargo/bin/rustup
+noblacklist ${HOME}/.local/share/cargo/bin/rustc
+noblacklist ${HOME}/.local/share/cargo/bin/rust-gdb
+noblacklist ${HOME}/.local/share/cargo/bin/rust-lldb
+noblacklist ${HOME}/.rustup
+noblacklist ${HOME}/.gitconfig
+noblacklist ${CWD}
+
+whitelist ${HOME}/.config/nvim
+whitelist ${HOME}/.config/codex
+whitelist ${HOME}/Android
+whitelist ${HOME}/.local/share/gradle
+whitelist ${HOME}/.local/share/uv
+whitelist ${HOME}/.local/share/cargo
+whitelist ${HOME}/.rustup
+whitelist ${HOME}/.ansible
+whitelist ${HOME}/.gitconfig
+whitelist ${CWD}
+
+read-only ${HOME}/.gitconfig
+
 #ignore dbus-user none
 #dbus-user filter
 #dbus-user.talk org.freedesktop.Notifications
+
+#private-bin codex,bash,sh,git,env,dirname,basename,readlink,find,grep,sed,awk,cat,cp,mv,rm,mkdir,tee,head,tail,wc,sort,tar,gzip,unzip,curl,python3,node,npm,uv,rustc,rustfmt,xz,zstd,rg,ls,stat

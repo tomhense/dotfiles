@@ -1,7 +1,6 @@
 noblacklist /media
 
-
-mkdir ${HOME}/Documents/KeePassXC
+noblacklist ${HOME}/Documents/KeePassXC
 whitelist ${HOME}/Documents/KeePassXC
 
 # For keepass browser extension

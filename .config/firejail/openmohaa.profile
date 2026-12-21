@@ -1,4 +1,3 @@
-
 # Firejail profile for openmohaa
 # Description: Open-source reimplementation of Medal of Honor: Allied Assault
 # This file is overwritten after every install/update
@@ -41,7 +40,7 @@ protocol unix,inet,inet6,netlink
 seccomp
 
 disable-mnt
-private-bin openmohaa,launch_openmohaa_breakthrough,launch_openmohaa_base,launch_openmohaa_spearhead
+private-bin launch_openmohaa_base,launch_openmohaa_breakthrough,launch_openmohaa_spearhead,openmohaa
 private-cache
 private-dev
 private-etc @games,@x11

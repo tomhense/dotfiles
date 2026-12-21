@@ -1,0 +1,2 @@
+noblacklist ${HOME}/.config/codex
+whitelist ${HOME}/.config/codex

@@ -1,1 +1,2 @@
-noblacklist /media
+#noblacklist ${CWD}
+#whitelist ${CWD}

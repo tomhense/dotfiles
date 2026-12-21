@@ -99,3 +99,6 @@ export KDEHOME="${XDG_CONFIG_HOME:-$HOME/.config}/kde"
 
 # Steam
 export PROTON_ENABLE_WAYLAND=1
+
+# Claude
+export CLAUDE_CONFIG_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/claude"

@@ -2,8 +2,52 @@ noblacklist /media
 
 ignore read-only ${HOME}/.local/state/nvim
 
+noblacklist ${HOME}/Documents
 noblacklist ${HOME}/.config/codex
+noblacklist ${HOME}/.local/share/claude
 noblacklist ${HOME}/.config/nvim
 noblacklist ${HOME}/.local/share/nvim
 noblacklist ${HOME}/.local/state/nvim
 noblacklist ${HOME}/.vim
+noblacklist ${HOME}/.config/VSCodium
+noblacklist ${HOME}/.local/share/gradle
+noblacklist ${HOME}/.local/share/uv
+noblacklist ${HOME}/.local/share/cargo
+noblacklist ${HOME}/.local/share/cargo/bin/rustup
+noblacklist ${HOME}/.local/share/cargo/bin/rustc
+noblacklist ${HOME}/.local/share/cargo/bin/rust-gdb
+noblacklist ${HOME}/.local/share/cargo/bin/rust-lldb
+noblacklist ${HOME}/.rustup
+noblacklist ${HOME}/.ansible
+noblacklist ${HOME}/.gitconfig
+noblacklist ${HOME}/.local/state/Visual Studio Code
+noblacklist ${HOME}/.config/Visual Studio Code
+noblacklist ${HOME}/.vscode-oss
+noblacklist ${CWD}
+
+include allow-python3.inc
+
+ignore include allow-common-devel.inc
+include disable-common.inc
+include disable-devel.inc
+include disable-programs.inc
+include disable-xdg.inc
+include disable-proc.inc
+
+whitelist ${HOME}/.vscode-oss
+whitelist ${HOME}/.local/state/Visual Studio Code
+whitelist ${HOME}/.config/Visual Studio Code
+whitelist ${HOME}/.config/nvim
+whitelist ${HOME}/.config/codex
+whitelist ${HOME}/.local/share/claude
+whitelist ${HOME}/.config/VSCodium
+whitelist ${HOME}/Android
+whitelist ${HOME}/.local/share/gradle
+whitelist ${HOME}/.local/share/uv
+whitelist ${HOME}/.local/share/cargo
+whitelist ${HOME}/.rustup
+whitelist ${HOME}/.ansible
+whitelist ${HOME}/.gitconfig
+whitelist ${CWD}
+
+read-only ${HOME}/.gitconfig
