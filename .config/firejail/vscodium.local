@@ -1,1 +1,2 @@
-include allow-ssh.inc
+# Redirect
+include codium.local

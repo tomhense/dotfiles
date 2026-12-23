@@ -1,7 +1,3 @@
-#net enp12s0
-#netfilter nolocal.net
-#netfilter6 nolocal6.net
-
 noblacklist ${HOME}/Documents
 noblacklist ${HOME}/.config/nvim
 noblacklist ${HOME}/.config/codex # Because we use CODEX_HOME
@@ -30,8 +26,5 @@ whitelist ${CWD}
 
 read-only ${HOME}/.gitconfig
 
-#ignore dbus-user none
-#dbus-user filter
-#dbus-user.talk org.freedesktop.Notifications
-
-#private-bin codex,bash,sh,git,env,dirname,basename,readlink,find,grep,sed,awk,cat,cp,mv,rm,mkdir,tee,head,tail,wc,sort,tar,gzip,unzip,curl,python3,node,npm,uv,rustc,rustfmt,xz,zstd,rg,ls,stat
+dbus-user none
+dbus-system none
